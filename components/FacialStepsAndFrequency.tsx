@@ -43,7 +43,7 @@ export default function FacialStepsAndFrequency({
 
         {/* Heading */}
         <div className="mb-6 border-b border-[#E5EAE5] pb-4">
-          <h2 className="font-[family-name:var(--font-figtree)] text-[12px] font-medium uppercase tracking-[0.04em] text-[#222222]">
+          <h2 className="font-[family-name:var(--font-figtree)] text-[13px] font-medium uppercase tracking-[0.04em] text-[#222222]">
             Your Facial Step by Step
           </h2>
         </div>
@@ -69,7 +69,7 @@ export default function FacialStepsAndFrequency({
 
               {/* Step Content */}
               <div>
-                <h3 className="mb-4 font-[family-name:var(--font-figtree)] text-[12px] font-medium uppercase text-[#222222]">
+                <h3 className="mb-4 font-[family-name:var(--font-figtree)] text-[13px] font-medium uppercase text-[#222222]">
                   {step.title}
                 </h3>
 
