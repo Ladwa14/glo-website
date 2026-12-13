@@ -16,7 +16,7 @@ const Footer = () => {
             glo
           </a>
 
-          <p className="mt-6 text-[12px] leading-[1.8] text-white max-w-[210px]">
+          <p className="mt-6 text-[15px] leading-[1.8] text-white max-w-[210px]">
             Lorem ipsum dolor sit amet,
             consectetur adipiscing elit.
           </p>
@@ -25,11 +25,11 @@ const Footer = () => {
 
         {/* GLO */}
         <div>
-          <h3 className="text-[12px] font-semibold mb-5">
+          <h3 className="text-[15px] font-semibold mb-5">
             GLO
           </h3>
 
-          <ul className="space-y-3 text-[12px] text-white/90">
+          <ul className="space-y-3 text-[15px] text-white/90">
             <li><a href="#about" className="hover:underline">About</a></li>
             <li><a href="#memberships" className="hover:underline">Membership</a></li>
             <li><a href="#careers" className="hover:underline">Careers</a></li>
@@ -38,11 +38,11 @@ const Footer = () => {
 
         {/* Help */}
         <div>
-          <h3 className="text-[12px] font-semibold mb-5">
+          <h3 className="text-[15px] font-semibold mb-5">
             HELP
           </h3>
 
-          <ul className="space-y-3 text-[12px] text-white/90">
+          <ul className="space-y-3 text-[15px] text-white/90">
             <li><a href="#faq" className="hover:underline">FAQs</a></li>
             <li><a href="#contact" className="hover:underline">Contact</a></li>
             <li><a href="#pre-post-care" className="hover:underline">Pre/Post Care</a></li>
@@ -51,11 +51,11 @@ const Footer = () => {
 
         {/* Legal */}
         <div>
-          <h3 className="text-[12px] font-semibold mb-5">
+          <h3 className="text-[15px] font-semibold mb-5">
             LEGAL
           </h3>
 
-          <ul className="space-y-3 text-[12px] text-white/90">
+          <ul className="space-y-3 text-[15px] text-white/90">
             <li><a href="#privacy" className="hover:underline">Privacy</a></li>
             <li><a href="#terms" className="hover:underline">Terms</a></li>
           </ul>
@@ -63,11 +63,11 @@ const Footer = () => {
 
         {/* Get In Touch */}
         <div>
-          <h3 className="text-[12px] font-semibold mb-5 whitespace-nowrap">
+          <h3 className="text-[15px] font-semibold mb-5 whitespace-nowrap">
             GET IN TOUCH
           </h3>
 
-          <ul className="space-y-3 text-[12px] text-white/90">
+          <ul className="space-y-3 text-[15px] text-white/90">
             <li>
               <a href="#instagram" className="hover:underline">
                 Instagram
@@ -90,11 +90,11 @@ const Footer = () => {
 
         {/* Contact Details */}
         <div>
-          <h3 className="text-[12px] font-semibold mb-5 whitespace-nowrap">
+          <h3 className="text-[15px] font-semibold mb-5 whitespace-nowrap">
             SAY HELLO TO US
           </h3>
 
-          <div className="space-y-5 text-[12px] text-white/90">
+          <div className="space-y-5 text-[15px] text-white/90">
 
             {/* Phone */}
             <div>
@@ -173,7 +173,7 @@ const Footer = () => {
       {/* Copyright */}
       <div className="border-t border-white/20 pt-5 text-center">
 
-        <p className="text-[11px] text-white">
+        <p className="text-[15px] text-white">
           © 2026 GLO. ALL RIGHTS RESERVED.
         </p>
 

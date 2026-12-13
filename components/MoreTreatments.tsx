@@ -38,7 +38,7 @@ export default function MoreTreatments() {
 
         {/* Section Heading */}
         <div className="mb-6 border-b border-[#E5EAE5] pb-4">
-          <h2 className="font-[family-name:var(--font-figtree)] text-[12px] font-medium uppercase tracking-[0.04em] text-[#222222]">
+          <h2 className="font-[family-name:var(--font-figtree)] text-[15px] font-medium uppercase tracking-[0.04em] text-[#222222]">
             More Treatments
           </h2>
         </div>
@@ -78,7 +78,7 @@ export default function MoreTreatments() {
               </div>
 
               {/* Description */}
-              <p className="mt-2 text-center font-[family-name:var(--font-figtree)] text-[10px] leading-[1.5] text-[#333333] md:text-[12px]">
+              <p className="mt-2 text-center font-[family-name:var(--font-figtree)] text-[10px] leading-[1.5] text-[#333333] md:text-[15px]">
                 {treatment.description}
               </p>
 

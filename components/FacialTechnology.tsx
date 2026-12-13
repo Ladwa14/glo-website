@@ -129,23 +129,24 @@ export default function FacialTechnology({
               ))}
             </div>
 
-            {/* Active Technology Details */}
-            <div className="space-y-3">
-              {details.map((detail) => (
-                <div
-                  key={detail.label}
-                  className="grid grid-cols-1 gap-1 md:grid-cols-[80px_1fr] md:gap-3"
-                >
-                  <span className="font-[family-name:var(--font-figtree)] text-[13px] text-[#999999]">
-                    {detail.label}
-                  </span>
+            
+           {/* Active Technology Details */}
+<div className="space-y-3">
+  {details.map((detail) => (
+    <div
+      key={detail.label}
+      className="grid grid-cols-[100px_1fr] gap-3 md:grid-cols-[110px_1fr] md:gap-4"
+    >
+      <span className="font-[family-name:var(--font-figtree)] text-[15px] text-[#999999]">
+        {detail.label}
+      </span>
 
-                  <p className="font-[family-name:var(--font-figtree)] text-[13px] leading-[1.6] text-[#333333]">
-                    {detail.content}
-                  </p>
-                </div>
-              ))}
-            </div>
+      <p className="font-[family-name:var(--font-figtree)] text-[15px] leading-[1.6] text-[#333333]">
+        {detail.content}
+      </p>
+    </div>
+  ))}
+</div>
           </div>
 
           {/* RIGHT IMAGE */}

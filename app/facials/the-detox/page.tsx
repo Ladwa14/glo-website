@@ -225,7 +225,7 @@ export default function IndividualFacialPage() {
             />
 
             {/* Breadcrumb */}
-            <div className="absolute left-6 top-6 z-10 md:left-8 md:top-7">
+            <div className="absolute left-6 top-6 z-10 md:left-8 md:top-7 text-[13px]">
               <div className="flex flex-wrap items-center gap-2 font-[family-name:var(--font-figtree)] text-[12px] text-white">
 
                 <a href="/" className="hover:underline">
@@ -247,7 +247,7 @@ export default function IndividualFacialPage() {
           <div className="flex flex-col justify-center bg-white px-6 py-10 md:px-8 lg:px-12 xl:px-14 md:py-12">
 
             {/* Category */}
-            <div className="mb-5 flex items-center gap-3 font-[family-name:var(--font-figtree)] text-[11px] text-[#888888]">
+            <div className="mb-5 flex items-center gap-3 font-[family-name:var(--font-figtree)] text-[13px] text-[#888888]">
 
               <span>{facial.category}</span>
 
@@ -263,25 +263,25 @@ export default function IndividualFacialPage() {
             </h1>
 
             {/* Subtitle */}
-            <h2 className="mt-1 font-[family-name:var(--font-figtree)] text-[13px] font-medium uppercase tracking-[0.04em] text-[#286B4B]">
+            <h2 className="mt-1 font-[family-name:var(--font-figtree)] text-[15px] font-medium uppercase tracking-[0.04em] text-[#286B4B]">
               {facial.subtitle}
             </h2>
 
             {/* Description */}
-            <p className="mt-3 max-w-[580px] font-[family-name:var(--font-figtree)] text-[13px] leading-[1.6] text-[#333333] md:text-[14px]">
+            <p className="mt-3 max-w-[580px] font-[family-name:var(--font-figtree)] text-[13px] leading-[1.6] text-[#333333] md:text-[15px]">
               {facial.description}
             </p>
 
             {/* Pricing */}
             <div className="mt-4 flex flex-wrap items-center gap-3 border-b border-[#E8E8E8] pb-6 font-[family-name:var(--font-figtree)] text-[12px]">
 
-              <span className="text-[#25A866]">
+              <span className="text-[#25A866] text-[15px]">
                 Member: {facial.memberPrice}
               </span>
 
-              <span className="text-[#888888]">•</span>
+              <span className="text-[#888888] text-[15px]">•</span>
 
-              <span className="text-[#222222]">
+              <span className="text-[#222222] text-[15px]">
                 Drop-in: {facial.dropPrice}
               </span>
 
@@ -290,11 +290,11 @@ export default function IndividualFacialPage() {
             {/* Duration */}
             <div className="mt-5 grid grid-cols-[90px_1fr] items-center gap-3 font-[family-name:var(--font-figtree)] text-[12px]">
 
-              <span className="text-[#888888]">
+              <span className="text-[#888888] text-[15px]">
                 Duration
               </span>
 
-              <span className="text-[#333333]">
+              <span className="text-[#333333] text-[15px]">
                 {facial.duration}
               </span>
 
@@ -303,11 +303,11 @@ export default function IndividualFacialPage() {
             {/* Skin Concerns */}
             <div className="mt-5 grid grid-cols-[90px_1fr] gap-3">
 
-              <span className="pt-0.5 font-[family-name:var(--font-figtree)] text-[12px] text-[#888888]">
+              <span className="pt-0.5 font-[family-name:var(--font-figtree)] text-[15px] text-[#888888]">
                 Skin Concerns
               </span>
 
-              <ul className="list-disc space-y-1 pl-4 font-[family-name:var(--font-figtree)] text-[12px] leading-[1.45] text-[#333333]">
+              <ul className="list-disc space-y-1 pl-4 font-[family-name:var(--font-figtree)] text-[15px] leading-[1.45] text-[#333333]">
 
                 {facial.concerns.map((concern) => (
                   <li key={concern}>
@@ -324,7 +324,7 @@ export default function IndividualFacialPage() {
 
               <a
                 href="/book"
-                className="inline-flex min-w-[135px] items-center justify-center bg-[#286B4B] px-7 py-3 font-[family-name:var(--font-figtree)] text-[12px] text-white transition-colors duration-300 hover:bg-[#005C38]"
+                className="inline-flex min-w-[135px] items-center justify-center bg-[#286B4B] px-7 py-3 font-[family-name:var(--font-figtree)] text-[15px] text-white transition-colors duration-300 hover:bg-[#005C38]"
               >
                 Book Now
               </a>
@@ -342,13 +342,13 @@ export default function IndividualFacialPage() {
 
             {/* Heading */}
             <div className="mb-5 border-b border-[#DFE8E0] pb-3">
-              <h2 className="font-[family-name:var(--font-figtree)] text-[12px] font-medium uppercase tracking-[0.04em] text-[#222222]">
+              <h2 className="font-[family-name:var(--font-figtree)] text-[15px] font-medium uppercase tracking-[0.04em] text-[#222222]">
                 What It Is
               </h2>
             </div>
 
             {/* Description */}
-            <p className="max-w-[1100px] font-[family-name:var(--font-figtree)] text-[12px] leading-[1.7] text-[#333333] md:text-[13px]">
+            <p className="max-w-[1100px] font-[family-name:var(--font-figtree)] text-[12px] leading-[1.7] text-[#333333] md:text-[15px]">
               The Detox combines ultrasonic cleansing and aqua micro-suction to remove pore congestion and surface impurities, followed by glycolic-based jet spray infusion to refine texture and improve radiance. Radiofrequency and LED light therapy complete the treatment, supporting skin rejuvenation and leaving the complexion smoother, hydrated and refreshed.
             </p>
 
@@ -363,7 +363,7 @@ export default function IndividualFacialPage() {
 
             {/* Heading */}
             <div className="mb-6 border-b border-[#E5EAE5] pb-3">
-              <h2 className="font-[family-name:var(--font-figtree)] text-[12px] font-medium uppercase tracking-[0.04em] text-[#222222]">
+              <h2 className="font-[family-name:var(--font-figtree)] text-[15px] font-medium uppercase tracking-[0.04em] text-[#222222]">
                 What This Facial Targets
               </h2>
             </div>
@@ -379,7 +379,7 @@ export default function IndividualFacialPage() {
                 >
 
                   {/* Goal Name */}
-                  <span className="whitespace-nowrap font-[family-name:var(--font-figtree)] text-[11px] text-[#333333] md:text-[12px]">
+                  <span className="whitespace-nowrap font-[family-name:var(--font-figtree)] text-[13px] text-[#333333] md:text-[15px]">
                     {goal.title}
                   </span>
 

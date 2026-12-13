@@ -40,13 +40,13 @@ export default function FacialCareInformation({
 
             {/* Section Heading */}
             <div className="mb-5 border-b border-[#DFE8E0] pb-4">
-              <h2 className="font-[family-name:var(--font-figtree)] text-[13px] font-medium uppercase tracking-[0.04em] text-[#222222]">
+              <h2 className="font-[family-name:var(--font-figtree)] text-[15px] font-medium uppercase tracking-[0.04em] text-[#222222]">
                 {section.title}
               </h2>
             </div>
 
             {/* Information List */}
-            <ul className="list-disc space-y-1 pl-4 font-[family-name:var(--font-figtree)] text-[13px] leading-[1.5] text-[#333333] md:text-[13px]">
+            <ul className="list-disc space-y-1 pl-4 font-[family-name:var(--font-figtree)] text-[15px] leading-[1.5] text-[#333333] md:text-[15px]">
               {section.items.map((item, index) => (
                 <li key={index}>{item}</li>
               ))}
@@ -61,12 +61,12 @@ export default function FacialCareInformation({
         <div className="mx-auto max-w-[1440px]">
 
           <div className="mb-5 border-b border-[#DFE8E0] pb-4">
-            <h2 className="font-[family-name:var(--font-figtree)] text-[13px] font-medium uppercase tracking-[0.04em] text-[#222222]">
+            <h2 className="font-[family-name:var(--font-figtree)] text-[15px] font-medium uppercase tracking-[0.04em] text-[#222222]">
               Downtime or Side Effects
             </h2>
           </div>
 
-          <p className="font-[family-name:var(--font-figtree)] text-[13px] leading-[1.7] text-[#333333] md:text-[13px]">
+          <p className="font-[family-name:var(--font-figtree)] text-[15px] leading-[1.7] text-[#333333] md:text-[15px]">
             Minimal downtime. Mild temporary redness may occur.
           </p>
 
@@ -78,12 +78,12 @@ export default function FacialCareInformation({
         <div className="mx-auto max-w-[1440px]">
 
           <div className="mb-5 border-b border-[#E5EAE5] pb-4">
-            <h2 className="font-[family-name:var(--font-figtree)] text-[13px] font-medium uppercase tracking-[0.04em] text-[#222222]">
+            <h2 className="font-[family-name:var(--font-figtree)] text-[15px] font-medium uppercase tracking-[0.04em] text-[#222222]">
               Contraindications
             </h2>
           </div>
 
-          <p className="font-[family-name:var(--font-figtree)] text-[13px] leading-[1.7] text-[#333333] md:text-[13px]">
+          <p className="font-[family-name:var(--font-figtree)] text-[15px] leading-[1.7] text-[#333333] md:text-[15px]">
             Severe inflammatory acne, active rosacea flare-ups or a compromised skin barrier.
           </p>
 
@@ -95,12 +95,12 @@ export default function FacialCareInformation({
         <div className="mx-auto max-w-[1440px]">
 
           <div className="mb-5 border-b border-[#DFE8E0] pb-4">
-            <h2 className="font-[family-name:var(--font-figtree)] text-[13px] font-medium uppercase tracking-[0.04em] text-[#222222]">
+            <h2 className="font-[family-name:var(--font-figtree)] text-[15px] font-medium uppercase tracking-[0.04em] text-[#222222]">
               Frequency
             </h2>
           </div>
 
-          <h3 className="font-[family-name:var(--font-figtree)] text-[13px] font-medium uppercase tracking-[0.03em] text-[#286B4B]">
+          <h3 className="font-[family-name:var(--font-figtree)] text-[15px] font-medium uppercase tracking-[0.03em] text-[#286B4B]">
             {frequency}
           </h3>
 

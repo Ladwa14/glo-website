@@ -43,7 +43,7 @@ export default function FacialStepsAndFrequency({
 
         {/* Heading */}
         <div className="mb-6 border-b border-[#E5EAE5] pb-4">
-          <h2 className="font-[family-name:var(--font-figtree)] text-[13px] font-medium uppercase tracking-[0.04em] text-[#222222]">
+          <h2 className="font-[family-name:var(--font-figtree)] text-[15px] font-medium uppercase tracking-[0.04em] text-[#222222]">
             Your Facial Step by Step
           </h2>
         </div>
@@ -61,7 +61,7 @@ export default function FacialStepsAndFrequency({
             >
               {/* Step Number */}
               <div className="flex items-start gap-3 md:gap-0">
-                <span className="font-[family-name:var(--font-figtree)] text-[13px] text-[#777777]">
+                <span className="font-[family-name:var(--font-figtree)] text-[15px] text-[#777777]">
                   {step.number}
                 </span>
                 <span className="h-px w-5 bg-[#E5EAE5] md:hidden" />
@@ -69,36 +69,36 @@ export default function FacialStepsAndFrequency({
 
               {/* Step Content */}
               <div>
-                <h3 className="mb-4 font-[family-name:var(--font-figtree)] text-[13px] font-medium uppercase text-[#222222]">
+                <h3 className="mb-4 font-[family-name:var(--font-figtree)] text-[15px] font-medium uppercase text-[#222222]">
                   {step.title}
                 </h3>
 
-                <div className="grid grid-cols-1 gap-y-3 md:grid-cols-[80px_1fr] md:gap-x-3 lg:grid-cols-[80px_1fr]">
+                <div className="grid grid-cols-[105px_1fr] gap-x-4 gap-y-3">
 
                   {/* What We Do */}
-                  <span className="font-[family-name:var(--font-figtree)] text-[13px] text-[#999999]">
+                  <span className="font-[family-name:var(--font-figtree)] text-[15px] text-[#999999]">
                     What we do
                   </span>
 
-                  <p className="font-[family-name:var(--font-figtree)] text-[13px] leading-[1.6] text-[#333333]">
+                  <p className="font-[family-name:var(--font-figtree)] text-[15px] leading-[1.6] text-[#333333]">
                     {step.whatWeDo}
                   </p>
 
                   {/* Why It Matters */}
-                  <span className="font-[family-name:var(--font-figtree)] text-[13px] text-[#999999]">
+                  <span className="font-[family-name:var(--font-figtree)] text-[15px] text-[#999999]">
                     Why it matters
                   </span>
 
-                  <p className="font-[family-name:var(--font-figtree)] text-[13px] leading-[1.6] text-[#333333]">
+                  <p className="font-[family-name:var(--font-figtree)] text-[15px] leading-[1.6] text-[#333333]">
                     {step.whyItMatters}
                   </p>
 
                   {/* Duration */}
-                  <span className="font-[family-name:var(--font-figtree)] text-[13px] text-[#999999]">
+                  <span className="font-[family-name:var(--font-figtree)] text-[15px] text-[#999999]">
                     Duration
                   </span>
 
-                  <p className="font-[family-name:var(--font-figtree)] text-[13px] text-[#333333]">
+                  <p className="font-[family-name:var(--font-figtree)] text-[15px] text-[#333333]">
                     {step.duration}
                   </p>
 

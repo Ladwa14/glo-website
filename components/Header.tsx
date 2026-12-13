@@ -59,7 +59,7 @@ const Header = () => {
           <path d="M15 18L9 12L15 6" />
         </svg>
 
-        <span className="text-[13px] uppercase tracking-wide">
+        <span className="text-[15px] uppercase tracking-wide">
           {title}
         </span>
       </button>
@@ -72,7 +72,7 @@ const Header = () => {
             key={item}
             href={`#${item.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
             onClick={closeMenu}
-            className="py-[11px] text-[13px] text-black hover:text-[#20B45A] transition-colors"
+            className="py-[11px] text-[15px] text-black hover:text-[#20B45A] transition-colors"
           >
             {item}
           </a>
@@ -128,8 +128,8 @@ const Header = () => {
           >
             {menuOpen ? (
               <svg
-                width="22"
-                height="22"
+                width="24"
+                height="24"
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
@@ -139,8 +139,8 @@ const Header = () => {
               </svg>
             ) : (
               <svg
-                width="22"
-                height="22"
+                width="24"
+                height="24"
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
@@ -153,7 +153,7 @@ const Header = () => {
 
           <a
             href="#memberships"
-            className="hidden md:block text-[13px] tracking-wide hover:opacity-60"
+            className="hidden md:block text-[15px] tracking-wide hover:opacity-60"
           >
             MEMBERSHIPS
           </a>
@@ -174,7 +174,7 @@ const Header = () => {
         {/* Right */}
         <a
           href="#book"
-          className="text-[13px] tracking-wide hover:opacity-60"
+          className="text-[15px] tracking-wide hover:opacity-60"
         >
           BOOK
         </a>
@@ -198,7 +198,7 @@ const Header = () => {
             {/* Treatments */}
             <button
               onClick={() => setActiveSubmenu("treatments")}
-              className="w-full flex items-center justify-between py-3 text-[13px] hover:text-[#20B45A] transition-colors"
+              className="w-full flex items-center justify-between py-3 text-[15px] hover:text-[#20B45A] transition-colors"
             >
              <a href="/treatments">Treatments</a>
 
@@ -217,7 +217,7 @@ const Header = () => {
             {/* Concerns */}
             <button
               onClick={() => setActiveSubmenu("concerns")}
-              className="w-full flex items-center justify-between py-3 text-[13px] hover:text-[#20B45A] transition-colors"
+              className="w-full flex items-center justify-between py-3 text-[15px] hover:text-[#20B45A] transition-colors"
             >
               CONCERNS
 
@@ -237,7 +237,7 @@ const Header = () => {
             <a
               href="#about"
               onClick={closeMenu}
-              className="block py-3 text-[13px] hover:text-[#20B45A] transition-colors"
+              className="block py-3 text-[15px] hover:text-[#20B45A] transition-colors"
             >
               ABOUT
             </a>

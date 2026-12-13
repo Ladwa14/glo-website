@@ -49,7 +49,7 @@ export default function FacialFormula({
 
         {/* Section Heading */}
         <div className="mb-6 border-b border-[#DFE8E0] pb-4">
-          <h2 className="font-[family-name:var(--font-figtree)] text-[12px] font-medium uppercase tracking-[0.04em] text-[#222222]">
+          <h2 className="font-[family-name:var(--font-figtree)] text-[15px] font-medium uppercase tracking-[0.04em] text-[#222222]">
             The Formula
           </h2>
         </div>
@@ -62,7 +62,7 @@ export default function FacialFormula({
               key={ingredient.name}
               type="button"
               onClick={() => setActiveIngredient(index)}
-              className={`px-3 py-2 font-[family-name:var(--font-figtree)] text-[13px] transition-colors duration-300 ${
+              className={`px-3 py-2 font-[family-name:var(--font-figtree)] text-[15px] transition-colors duration-300 ${
                 activeIngredient === index
                   ? "bg-[#286B4B] text-white"
                   : "bg-white text-[#333333] hover:bg-[#E8F1EA]"
@@ -98,12 +98,12 @@ export default function FacialFormula({
             </h3>
 
             {active.subtitle && (
-              <p className="mt-2 font-[family-name:var(--font-figtree)] text-[12px] font-medium text-[#286B4B] md:text-[13px]">
+              <p className="mt-2 font-[family-name:var(--font-figtree)] text-[12px] font-medium text-[#286B4B] md:text-[15px]">
                 {active.subtitle}
               </p>
             )}
 
-            <p className="mt-3 max-w-[450px] font-[family-name:var(--font-figtree)] text-[12px] leading-[1.7] text-[#444444] md:text-[13px]">
+            <p className="mt-3 max-w-[450px] font-[family-name:var(--font-figtree)] text-[12px] leading-[1.7] text-[#444444] md:text-[15px]">
               {active.description}
             </p>
 
