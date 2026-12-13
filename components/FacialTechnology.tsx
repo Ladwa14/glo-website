@@ -136,11 +136,11 @@ export default function FacialTechnology({
                   key={detail.label}
                   className="grid grid-cols-1 gap-1 md:grid-cols-[80px_1fr] md:gap-3"
                 >
-                  <span className="font-[family-name:var(--font-figtree)] text-[11px] text-[#999999]">
+                  <span className="font-[family-name:var(--font-figtree)] text-[13px] text-[#999999]">
                     {detail.label}
                   </span>
 
-                  <p className="font-[family-name:var(--font-figtree)] text-[11px] leading-[1.6] text-[#333333]">
+                  <p className="font-[family-name:var(--font-figtree)] text-[13px] leading-[1.6] text-[#333333]">
                     {detail.content}
                   </p>
                 </div>

@@ -46,7 +46,7 @@ export default function FacialCareInformation({
             </div>
 
             {/* Information List */}
-            <ul className="list-disc space-y-1 pl-4 font-[family-name:var(--font-figtree)] text-[11px] leading-[1.5] text-[#333333] md:text-[12px]">
+            <ul className="list-disc space-y-1 pl-4 font-[family-name:var(--font-figtree)] text-[13px] leading-[1.5] text-[#333333] md:text-[12px]">
               {section.items.map((item, index) => (
                 <li key={index}>{item}</li>
               ))}
@@ -66,7 +66,7 @@ export default function FacialCareInformation({
             </h2>
           </div>
 
-          <p className="font-[family-name:var(--font-figtree)] text-[11px] leading-[1.7] text-[#333333] md:text-[12px]">
+          <p className="font-[family-name:var(--font-figtree)] text-[13px] leading-[1.7] text-[#333333] md:text-[12px]">
             Minimal downtime. Mild temporary redness may occur.
           </p>
 
@@ -83,7 +83,7 @@ export default function FacialCareInformation({
             </h2>
           </div>
 
-          <p className="font-[family-name:var(--font-figtree)] text-[11px] leading-[1.7] text-[#333333] md:text-[12px]">
+          <p className="font-[family-name:var(--font-figtree)] text-[13px] leading-[1.7] text-[#333333] md:text-[12px]">
             Severe inflammatory acne, active rosacea flare-ups or a compromised skin barrier.
           </p>
 

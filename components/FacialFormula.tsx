@@ -62,7 +62,7 @@ export default function FacialFormula({
               key={ingredient.name}
               type="button"
               onClick={() => setActiveIngredient(index)}
-              className={`px-3 py-2 font-[family-name:var(--font-figtree)] text-[11px] transition-colors duration-300 ${
+              className={`px-3 py-2 font-[family-name:var(--font-figtree)] text-[13px] transition-colors duration-300 ${
                 activeIngredient === index
                   ? "bg-[#286B4B] text-white"
                   : "bg-white text-[#333333] hover:bg-[#E8F1EA]"

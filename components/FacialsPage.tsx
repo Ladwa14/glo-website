@@ -311,7 +311,7 @@ export default function FacialsPage() {
             </p>
 
             {/* Pricing */}
-            <div className="mt-3 flex flex-wrap items-center gap-2 border-b border-[#DFE8E0] pb-4 font-[family-name:var(--font-figtree)] text-[11px]">
+            <div className="mt-3 flex flex-wrap items-center gap-2 border-b border-[#DFE8E0] pb-4 font-[family-name:var(--font-figtree)] text-[13px]">
               <span className="text-[#28A968]">
                 Member: {treatment.memberPrice}
               </span>
@@ -327,7 +327,7 @@ export default function FacialsPage() {
                 Skin Concerns
               </h4>
 
-              <ul className="list-disc space-y-1 pl-4 font-[family-name:var(--font-figtree)] text-[11px] leading-[1.5] text-[#333333]">
+              <ul className="list-disc space-y-1 pl-4 font-[family-name:var(--font-figtree)] text-[13px] leading-[1.5] text-[#333333]">
                 {treatment.concerns.map((concern, i) => (
                   <li key={i}>{concern}</li>
                 ))}
@@ -337,7 +337,7 @@ export default function FacialsPage() {
             {/* Book Now */}
             <a
               href="/book"
-              className="mt-4 flex min-h-[34px] items-center justify-center border border-[#E8EDE8] bg-white font-[family-name:var(--font-figtree)] text-[11px] text-[#222222] transition-colors duration-300 hover:bg-[#005C38] hover:text-white"
+              className="mt-4 flex min-h-[34px] items-center justify-center border border-[#E8EDE8] bg-white font-[family-name:var(--font-figtree)] text-[13px] text-[#222222] transition-colors duration-300 hover:bg-[#005C38] hover:text-white"
             >
               Book Now
             </a>
@@ -345,7 +345,7 @@ export default function FacialsPage() {
             {/* Know More */}
             <a
               href="/facials/hydrate-glow"
-              className="mt-3 inline-flex items-center gap-2 font-[family-name:var(--font-figtree)] text-[11px] text-[#333333] hover:text-[#25B65A]"
+              className="mt-3 inline-flex items-center gap-2 font-[family-name:var(--font-figtree)] text-[13px] text-[#333333] hover:text-[#25B65A]"
             >
               Know More
               <span>→</span>
