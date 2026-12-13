@@ -1,0 +1,189 @@
+
+@import "tailwindcss";
+
+/* ========================================
+   GLOBAL RESET
+======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #222222;
+  font-family: var(--font-figtree), sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* ========================================
+   TYPOGRAPHY
+======================================== */
+
+/* Default Font: Figtree */
+
+body,
+button,
+input,
+textarea,
+select {
+  font-family: var(--font-figtree), sans-serif;
+}
+
+/* Hero Heading: Manrope */
+
+.hero-heading {
+  font-family: var(--font-manrope), sans-serif;
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 120%;
+  letter-spacing: 0;
+}
+
+/* ========================================
+   GLO ANNOUNCEMENT MARQUEE
+======================================== */
+
+.glo-marquee {
+  width: max-content;
+  animation: glo-scroll 35s linear infinite;
+  will-change: transform;
+}
+
+@keyframes glo-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-33.333%);
+  }
+}
+
+.glo-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* ========================================
+   TREATMENT CAROUSEL
+======================================== */
+
+.treatment-marquee {
+  animation: treatment-scroll 35s linear infinite;
+  will-change: transform;
+}
+
+@keyframes treatment-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.treatment-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Treatment Mobile Speed */
+
+@media (max-width: 767px) {
+  .treatment-marquee {
+    animation-duration: 28s;
+  }
+}
+
+/* ========================================
+   CONCERN & OUTCOME CAROUSEL
+======================================== */
+
+.concern-marquee {
+  animation: concern-scroll 35s linear infinite;
+  will-change: transform;
+}
+
+@keyframes concern-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.concern-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Concern Mobile Speed */
+
+@media (max-width: 767px) {
+  .concern-marquee {
+    animation-duration: 28s;
+  }
+}
+
+/* ========================================
+   REDUCED MOTION ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .glo-marquee,
+  .treatment-marquee,
+  .concern-marquee {
+    animation: none;
+  }
+}
+
+
+
+/* ========================================
+   PRESS LOGOS INFINITE MARQUEE
+======================================== */
+
+.press-marquee {
+  animation: press-scroll 20s linear infinite;
+  will-change: transform;
+}
+
+.press-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes press-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 767px) {
+  .press-marquee {
+    animation-duration: 22s;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .press-marquee {
+    animation: none;
+  }
+}
