@@ -39,7 +39,7 @@ export default function MoreTreatments() {
         {/* Section Heading */}
         <div className="mb-4 border-b border-[#E5EAE5] pb-3 md:mb-6 md:pb-4">
           <h2 className="font-[family-name:var(--font-figtree)] text-[15px] font-medium uppercase tracking-[0.04em] text-[#222222] md:text-[15px]">
-            More Treatments
+            More 
           </h2>
         </div>
 
