@@ -80,7 +80,7 @@ export default function FacialTechnology({
   initialActiveIndex?: number;
 }) {
   const [activeIndex, setActiveIndex] = useState(() =>
-    Math.min(initialActiveIndex, technologies.length - 1)
+    Math.max(0, Math.min(initialActiveIndex, technologies.length - 1))
   );
 
   const active = technologies[activeIndex];
@@ -95,30 +95,31 @@ export default function FacialTechnology({
   ];
 
   return (
-    <section className="bg-white px-6 py-12 md:px-9 md:py-16 lg:px-12">
+    <section className="bg-white px-5 py-9 md:px-9 md:py-16 lg:px-12">
       <div className="mx-auto max-w-[1440px]">
 
         {/* Section Heading */}
-        <div className="mb-6 border-b border-[#E5EAE5] pb-4">
-          <h2 className="font-[family-name:var(--font-figtree)] text-[12px] font-medium uppercase tracking-[0.04em] text-[#222222]">
+        <div className="mb-4 border-b border-[#E5EAE5] pb-3 md:mb-6 md:pb-4">
+          <h2 className="font-[family-name:var(--font-figtree)] text-[15px] font-medium uppercase tracking-[0.04em] text-[#222222] md:text-[12px]">
             Technology & Tools
           </h2>
         </div>
 
         {/* Main Layout */}
-        <div className="grid grid-cols-1 gap-7 md:grid-cols-[1.25fr_0.9fr] md:gap-8 lg:gap-12">
+        <div className="grid grid-cols-1 gap-5 md:grid-cols-[1.25fr_0.9fr] md:gap-8 lg:gap-12">
 
           {/* LEFT CONTENT */}
           <div>
 
             {/* Technology Tabs */}
-            <div className="mb-5 flex flex-col">
+            <div className="mb-4 flex flex-col md:mb-5">
               {technologies.map((technology, index) => (
                 <button
                   key={`${technology.name}-${index}`}
                   type="button"
                   onClick={() => setActiveIndex(index)}
-                  className={`w-full border-b border-[#E5EAE5] py-3 text-left font-[family-name:var(--font-figtree)] text-[20px] transition-colors duration-300 md:text-[21px] ${
+                  aria-pressed={activeIndex === index}
+                  className={`w-full border-b border-[#E5EAE5] py-2.5 text-left font-[family-name:var(--font-figtree)] text-[14px] transition-colors duration-300 md:py-3 md:text-[21px] ${
                     activeIndex === index
                       ? "border-b-2 border-b-[#222222] text-[#222222]"
                       : "text-[#999999] hover:text-[#444444]"
@@ -129,28 +130,27 @@ export default function FacialTechnology({
               ))}
             </div>
 
-            
-           {/* Active Technology Details */}
-<div className="space-y-3">
-  {details.map((detail) => (
-    <div
-      key={detail.label}
-      className="grid grid-cols-[100px_1fr] gap-3 md:grid-cols-[110px_1fr] md:gap-4"
-    >
-      <span className="font-[family-name:var(--font-figtree)] text-[15px] text-[#999999]">
-        {detail.label}
-      </span>
+            {/* Active Technology Details */}
+            <div className="space-y-3 md:space-y-3">
+              {details.map((detail) => (
+                <div
+                  key={detail.label}
+                  className="grid grid-cols-[78px_1fr] gap-3 md:grid-cols-[110px_1fr] md:gap-4"
+                >
+                  <span className="font-[family-name:var(--font-figtree)] text-[12px] text-[#999999] md:text-[15px]">
+                    {detail.label}
+                  </span>
 
-      <p className="font-[family-name:var(--font-figtree)] text-[15px] leading-[1.6] text-[#333333]">
-        {detail.content}
-      </p>
-    </div>
-  ))}
-</div>
+                  <p className="font-[family-name:var(--font-figtree)] text-[13px] leading-[1.6] text-[#333333] md:text-[15px]">
+                    {detail.content}
+                  </p>
+                </div>
+              ))}
+            </div>
           </div>
 
           {/* RIGHT IMAGE */}
-          <div className="relative min-h-[320px] overflow-hidden bg-[#C8C8C8] md:min-h-[480px]">
+          <div className="relative aspect-[1.4/1] overflow-hidden bg-[#C8C8C8] md:aspect-auto md:min-h-[480px]">
             <img
               key={active.image}
               src={active.image}

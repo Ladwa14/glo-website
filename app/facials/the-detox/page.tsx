@@ -215,7 +215,7 @@ export default function IndividualFacialPage() {
         <section className="grid grid-cols-1 md:grid-cols-2">
 
           {/* LEFT IMAGE */}
-          <div className="relative min-h-[420px] bg-[#777777] md:min-h-[calc(100vh-110px)]">
+         <div className="relative min-h-[100svh] bg-[#777777] md:min-h-[calc(100vh-110px)]">
 
             <img
               src={facial.image}
@@ -225,7 +225,7 @@ export default function IndividualFacialPage() {
             />
 
             {/* Breadcrumb */}
-            <div className="absolute left-6 top-6 z-10 md:left-8 md:top-7 text-[13px]">
+            <div className="absolute bottom-6 left-6 top-auto z-10 text-[13px] md:bottom-auto md:left-8 md:top-7">
               <div className="flex flex-wrap items-center gap-2 font-[family-name:var(--font-figtree)] text-[12px] text-white">
 
                 <a href="/" className="hover:underline">
@@ -319,17 +319,16 @@ export default function IndividualFacialPage() {
 
             </div>
 
-            {/* Book Now */}
-            <div className="mt-6">
-
-              <a
-                href="/book"
-                className="inline-flex min-w-[135px] items-center justify-center bg-[#286B4B] px-7 py-3 font-[family-name:var(--font-figtree)] text-[15px] text-white transition-colors duration-300 hover:bg-[#005C38]"
-              >
-                Book Now
-              </a>
-
-            </div>
+           
+{/* Book Now */}
+<div className="mt-6 w-full md:mt-6">
+  <a
+    href="/book"
+    className="flex w-full items-center justify-center bg-[#286B4B] px-6 py-4 font-[family-name:var(--font-figtree)] text-[20px] font-normal text-white transition-colors duration-300 hover:bg-[#005C38] md:inline-flex md:w-auto md:min-w-[135px] md:px-7 md:py-3 md:text-[15px]"
+  >
+    Book Now
+  </a>
+</div>
 
           </div>
 
@@ -356,58 +355,60 @@ export default function IndividualFacialPage() {
 
         </section>
 
-        {/* WHAT THIS FACIAL TARGETS SECTION */}
-        <section className="bg-white px-6 py-12 md:px-9 md:py-16 lg:px-12">
+      
+{/* WHAT THIS FACIAL TARGETS SECTION */}
+<section className="bg-white px-6 py-10 md:px-9 md:py-16 lg:px-12">
 
-          <div className="mx-auto max-w-[1440px]">
+  <div className="mx-auto max-w-[1440px]">
 
-            {/* Heading */}
-            <div className="mb-6 border-b border-[#E5EAE5] pb-3">
-              <h2 className="font-[family-name:var(--font-figtree)] text-[15px] font-medium uppercase tracking-[0.04em] text-[#222222]">
-                What This Facial Targets
-              </h2>
-            </div>
+    {/* Heading */}
+    <div className="mb-4 border-b border-[#E5EAE5] pb-3 md:mb-6 md:pb-3">
+      <h2 className="font-[family-name:var(--font-figtree)] text-[15px] font-medium uppercase tracking-[0.04em] text-[#222222]">
+        What This Facial Targets
+      </h2>
+    </div>
 
-            {/* Skin Goals */}
-            <div className="grid grid-cols-2 gap-y-5 sm:grid-cols-3 lg:grid-cols-6">
+    {/* Skin Goals */}
+    <div className="grid grid-cols-1 gap-0 sm:grid-cols-3 sm:gap-y-5 lg:grid-cols-6">
 
-              {skinGoals.map((goal) => (
+      {skinGoals.map((goal) => (
 
-                <div
-                  key={goal.title}
-                  className="flex items-center justify-between gap-2 border-r border-[#E8EDE8] pr-3 last:border-0 sm:pr-4"
-                >
+        <div
+          key={goal.title}
+          className="flex items-center justify-between border-b border-[#E8EDE8] py-4 last:border-0 sm:justify-between sm:border-r sm:border-b-0 sm:py-0 sm:pr-3 sm:last:border-0 lg:pr-4"
+        >
 
-                  {/* Goal Name */}
-                  <span className="whitespace-nowrap font-[family-name:var(--font-figtree)] text-[13px] text-[#333333] md:text-[15px]">
-                    {goal.title}
-                  </span>
+          {/* Goal Name */}
+          <span className="font-[family-name:var(--font-figtree)] text-[15px] text-[#333333] md:text-[15px]">
+            {goal.title}
+          </span>
 
-                  {/* Rating Dots */}
-                  <div className="flex shrink-0 items-center gap-[3px]">
+          {/* Rating Dots */}
+          <div className="flex shrink-0 items-center gap-[4px]">
 
-                    {[1, 2, 3, 4, 5].map((dot) => (
-                      <span
-                        key={dot}
-                        className={`h-[7px] w-[7px] rounded-full border ${
-                          dot <= goal.rating
-                            ? "border-[#25B66A] bg-[#25B66A]"
-                            : "border-[#25B66A] bg-transparent"
-                        }`}
-                      />
-                    ))}
-
-                  </div>
-
-                </div>
-
-              ))}
-
-            </div>
+            {[1, 2, 3, 4, 5].map((dot) => (
+              <span
+                key={dot}
+                className={`h-[13px] w-[13px] rounded-full border border-[#25B66A] md:h-[7px] md:w-[7px] ${
+                  dot <= goal.rating
+                    ? "bg-[#25B66A]"
+                    : "bg-transparent"
+                }`}
+              />
+            ))}
 
           </div>
 
-        </section>
+        </div>
+
+      ))}
+
+    </div>
+
+  </div>
+
+</section>
+
 
         {/* THE FORMULA */}
        <FacialFormula ingredients={detoxFormula} />

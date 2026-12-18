@@ -1,35 +1,34 @@
 
 const Footer = () => {
   return (
-    <footer className="bg-[#20B653] text-white px-6 md:px-10 lg:px-12 pt-10 md:pt-8 pb-7">
+    <footer className="bg-[#20B653] px-5 pt-8 pb-6 text-white md:px-10 md:pt-8 md:pb-7 lg:px-12">
 
       {/* Main Footer */}
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-[2fr_1fr_1fr_1fr_1.1fr_1.5fr] gap-x-8 gap-y-10 pb-12 md:pb-16">
+      <div className="grid grid-cols-3 gap-x-3 gap-y-8 pb-8 md:grid-cols-3 md:gap-x-8 md:gap-y-10 md:pb-16 lg:grid-cols-[2fr_1fr_1fr_1fr_1.1fr_1.5fr]">
 
         {/* Brand */}
-        <div className="col-span-2 md:col-span-1">
+        <div className="col-span-3 md:col-span-1">
 
           <a
             href="/"
-            className="inline-block text-[38px] leading-none font-bold tracking-[-0.07em]"
+            className="inline-block text-[32px] font-bold leading-none tracking-[-0.07em] md:text-[38px]"
           >
             glo
           </a>
 
-          <p className="mt-6 text-[15px] leading-[1.8] text-white max-w-[210px]">
-            Lorem ipsum dolor sit amet,
-            consectetur adipiscing elit.
+          <p className="mt-5 max-w-full font-[family-name:var(--font-figtree)] text-[16px] leading-[1.9] text-white/95 md:mt-6 md:max-w-[210px] md:text-[15px]">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
           </p>
 
         </div>
 
         {/* GLO */}
         <div>
-          <h3 className="text-[15px] font-semibold mb-5">
+          <h3 className="mb-4 whitespace-nowrap font-[family-name:var(--font-figtree)] text-[15px] font-semibold md:mb-5 md:text-[15px]">
             GLO
           </h3>
 
-          <ul className="space-y-3 text-[15px] text-white/90">
+          <ul className="space-y-3 font-[family-name:var(--font-figtree)] text-[16px] text-white/90 md:text-[15px]">
             <li><a href="#about" className="hover:underline">About</a></li>
             <li><a href="#memberships" className="hover:underline">Membership</a></li>
             <li><a href="#careers" className="hover:underline">Careers</a></li>
@@ -38,11 +37,11 @@ const Footer = () => {
 
         {/* Help */}
         <div>
-          <h3 className="text-[15px] font-semibold mb-5">
+          <h3 className="mb-4 whitespace-nowrap font-[family-name:var(--font-figtree)] text-[15px] font-semibold md:mb-5 md:text-[15px]">
             HELP
           </h3>
 
-          <ul className="space-y-3 text-[15px] text-white/90">
+          <ul className="space-y-3 font-[family-name:var(--font-figtree)] text-[16px] text-white/90 md:text-[15px]">
             <li><a href="#faq" className="hover:underline">FAQs</a></li>
             <li><a href="#contact" className="hover:underline">Contact</a></li>
             <li><a href="#pre-post-care" className="hover:underline">Pre/Post Care</a></li>
@@ -51,23 +50,23 @@ const Footer = () => {
 
         {/* Legal */}
         <div>
-          <h3 className="text-[15px] font-semibold mb-5">
+          <h3 className="mb-4 whitespace-nowrap font-[family-name:var(--font-figtree)] text-[15px] font-semibold md:mb-5 md:text-[15px]">
             LEGAL
           </h3>
 
-          <ul className="space-y-3 text-[15px] text-white/90">
+          <ul className="space-y-3 font-[family-name:var(--font-figtree)] text-[16px] text-white/90 md:text-[15px]">
             <li><a href="#privacy" className="hover:underline">Privacy</a></li>
             <li><a href="#terms" className="hover:underline">Terms</a></li>
           </ul>
         </div>
 
         {/* Get In Touch */}
-        <div>
-          <h3 className="text-[15px] font-semibold mb-5 whitespace-nowrap">
+        <div className="col-span-1 mt-1 md:col-span-1 md:mt-0">
+          <h3 className="mb-4 whitespace-nowrap font-[family-name:var(--font-figtree)] text-[14px] font-semibold md:mb-5 md:text-[15px]">
             GET IN TOUCH
           </h3>
 
-          <ul className="space-y-3 text-[15px] text-white/90">
+          <ul className="space-y-3 font-[family-name:var(--font-figtree)] text-[16px] text-white/90 md:text-[15px]">
             <li>
               <a href="#instagram" className="hover:underline">
                 Instagram
@@ -89,12 +88,12 @@ const Footer = () => {
         </div>
 
         {/* Contact Details */}
-        <div>
-          <h3 className="text-[15px] font-semibold mb-5 whitespace-nowrap">
+        <div className="col-span-2 mt-1 md:col-span-1 md:mt-0">
+          <h3 className="mb-4 whitespace-nowrap font-[family-name:var(--font-figtree)] text-[14px] font-semibold md:mb-5 md:text-[15px]">
             SAY HELLO TO US
           </h3>
 
-          <div className="space-y-5 text-[15px] text-white/90">
+          <div className="space-y-5 font-[family-name:var(--font-figtree)] text-[16px] text-white/90 md:text-[15px]">
 
             {/* Phone */}
             <div>
@@ -114,7 +113,7 @@ const Footer = () => {
 
               <a
                 href="mailto:relations@glo.in"
-                className="underline underline-offset-2"
+                className="underline underline-offset-2 break-all"
               >
                 relations@glo.in
               </a>
@@ -124,15 +123,15 @@ const Footer = () => {
             <div>
               <p className="mb-3">Locations</p>
 
-              <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-3 md:gap-x-5">
 
                 <a
                   href="#versova"
-                  className="flex items-center gap-1.5 underline underline-offset-2 whitespace-nowrap"
+                  className="flex items-center gap-1.5 whitespace-nowrap underline underline-offset-2"
                 >
                   <svg
-                    width="14"
-                    height="14"
+                    width="15"
+                    height="15"
                     viewBox="0 0 24 24"
                     fill="none"
                     stroke="currentColor"
@@ -146,11 +145,11 @@ const Footer = () => {
 
                 <a
                   href="#andheri-west"
-                  className="flex items-center gap-1.5 underline underline-offset-2 whitespace-nowrap"
+                  className="flex items-center gap-1.5 whitespace-nowrap underline underline-offset-2"
                 >
                   <svg
-                    width="14"
-                    height="14"
+                    width="15"
+                    height="15"
                     viewBox="0 0 24 24"
                     fill="none"
                     stroke="currentColor"
@@ -173,7 +172,7 @@ const Footer = () => {
       {/* Copyright */}
       <div className="border-t border-white/20 pt-5 text-center">
 
-        <p className="text-[15px] text-white">
+        <p className="font-[family-name:var(--font-figtree)] text-[14px] text-white md:text-[15px]">
           © 2026 GLO. ALL RIGHTS RESERVED.
         </p>
 

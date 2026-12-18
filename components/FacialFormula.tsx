@@ -42,27 +42,29 @@ export default function FacialFormula({
 
   const active = ingredients[activeIngredient];
 
+  if (!active) return null;
+
   return (
-    <section className="bg-[#F5FBF6] px-6 py-12 md:px-9 md:py-16 lg:px-12">
+    <section className="bg-[#F5FBF6] px-5 py-9 md:px-9 md:py-16 lg:px-12">
 
       <div className="mx-auto max-w-[1440px]">
 
         {/* Section Heading */}
-        <div className="mb-6 border-b border-[#DFE8E0] pb-4">
-          <h2 className="font-[family-name:var(--font-figtree)] text-[15px] font-medium uppercase tracking-[0.04em] text-[#222222]">
+        <div className="mb-4 border-b border-[#DFE8E0] pb-3 md:mb-6 md:pb-4">
+          <h2 className="font-[family-name:var(--font-figtree)] text-[15px] font-medium uppercase tracking-[0.04em] text-[#222222] md:text-[15px]">
             The Formula
           </h2>
         </div>
 
         {/* Ingredient Tabs */}
-        <div className="mb-3 flex flex-wrap items-center gap-2">
+        <div className="mb-3 flex flex-wrap items-center gap-1.5 md:gap-2">
 
           {ingredients.map((ingredient, index) => (
             <button
               key={ingredient.name}
               type="button"
               onClick={() => setActiveIngredient(index)}
-              className={`px-3 py-2 font-[family-name:var(--font-figtree)] text-[15px] transition-colors duration-300 ${
+              className={`px-2.5 py-1.5 font-[family-name:var(--font-figtree)] text-[13px] transition-colors duration-300 md:px-3 md:py-2 md:text-[15px] ${
                 activeIngredient === index
                   ? "bg-[#286B4B] text-white"
                   : "bg-white text-[#333333] hover:bg-[#E8F1EA]"
@@ -91,19 +93,19 @@ export default function FacialFormula({
           </div>
 
           {/* Ingredient Description */}
-          <div className="flex min-h-[220px] flex-col justify-center bg-white px-6 py-10 md:px-8 lg:px-12">
+          <div className="flex min-h-0 flex-col justify-center bg-white px-4 py-5 md:min-h-[220px] md:px-8 md:py-10 lg:px-12">
 
-            <h3 className="font-[family-name:var(--font-figtree)] text-[24px] font-normal text-[#222222] md:text-[30px]">
+            <h3 className="font-[family-name:var(--font-figtree)] text-[21px] font-normal text-[#222222] md:text-[30px]">
               {active.name}
             </h3>
 
             {active.subtitle && (
-              <p className="mt-2 font-[family-name:var(--font-figtree)] text-[12px] font-medium text-[#286B4B] md:text-[15px]">
+              <p className="mt-1.5 font-[family-name:var(--font-figtree)] text-[13px] font-medium text-[#286B4B] md:mt-2 md:text-[15px]">
                 {active.subtitle}
               </p>
             )}
 
-            <p className="mt-3 max-w-[450px] font-[family-name:var(--font-figtree)] text-[12px] leading-[1.7] text-[#444444] md:text-[15px]">
+            <p className="mt-2 font-[family-name:var(--font-figtree)] text-[13px] leading-[1.65] text-[#444444] md:mt-3 md:max-w-[450px] md:text-[15px] md:leading-[1.7]">
               {active.description}
             </p>
 
