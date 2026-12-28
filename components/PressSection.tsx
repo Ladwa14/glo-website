@@ -1,88 +1,54 @@
 
-const pressItems = [
+const pressLogos = [
   {
-    title: "TOP RUNNER",
-    description: "JUST DROPPED — THE SALMON DNA FACIAL",
-    link: "#featured",
+    name: "VOGUE",
+    className: "font-serif font-bold tracking-[0.04em]",
   },
   {
-    title: "THE GLO EDIT",
-    description: "WHAT PDRN ACTUALLY DOES",
-    link: "#featured",
+    name: "Forbes",
+    className: "font-serif font-bold tracking-[-0.04em]",
   },
   {
-    title: "IN FOCUS",
-    description: "SKIN REJUVENATION",
-    link: "#concerns",
+    name: "ELLE",
+    className: "font-serif font-bold tracking-[0.08em]",
   },
   {
-    title: "GLO MORE",
-    description: "JOIN THE CLUB",
-    link: "#memberships",
+    name: "GLAMOUR",
+    className: "font-serif font-bold tracking-[0.02em]",
+  },
+  {
+    name: "Harper's BAZAAR",
+    className: "font-serif font-bold tracking-[-0.04em]",
   },
 ];
 
 const PressSection = () => {
   return (
-    <section className="w-full bg-white py-12 md:py-16 overflow-hidden">
-
-      <div className="press-marquee-wrapper w-full overflow-hidden">
-
-        <div className="press-marquee flex w-max">
-
+    <section className="w-full overflow-hidden bg-white py-12 md:py-16">
+      <div className="w-full overflow-hidden">
+        <div className="press-marquee flex w-max items-center">
           {[0, 1].map((group) => (
             <div
               key={group}
               aria-hidden={group === 1}
-              className="
-                flex
-                items-center
-                shrink-0
-                gap-10
-                md:gap-16
-                lg:gap-20
-                px-6
-                md:px-10
-              "
+              className="flex shrink-0 items-center gap-14 px-7 md:gap-24 md:px-12 lg:gap-32 lg:px-16"
             >
-
-              {pressItems.map((item, index) => (
-                <a
-                  href={item.link}
+              {pressLogos.map((logo, index) => (
+                <div
                   key={`${group}-${index}`}
-                  tabIndex={group === 1 ? -1 : 0}
-                  className="
-                    flex
-                    flex-col
-                    justify-center
-                    shrink-0
-                    w-[230px]
-                    md:w-[280px]
-                    lg:w-[320px]
-                    min-h-[65px]
-                    md:min-h-[85px]
-                    text-[#252525]
-                  "
+                  className="flex h-[65px] shrink-0 items-center justify-center md:h-[85px]"
                 >
-
-                  <span className="text-[11px] md:text-[13px] font-medium tracking-[0.08em]">
-                    {item.title}
+                  <span
+                    className={`${logo.className} whitespace-nowrap text-[25px] text-[#222222] md:text-[34px] lg:text-[40px]`}
+                  >
+                    {logo.name}
                   </span>
-
-                  <span className="mt-2 text-[12px] md:text-[14px] text-[#555555] leading-snug">
-                    {item.description}
-                  </span>
-
-                </a>
+                </div>
               ))}
-
             </div>
           ))}
-
         </div>
-
       </div>
-
     </section>
   );
 };
