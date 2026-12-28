@@ -17,7 +17,7 @@ const Footer = () => {
           </a>
 
           <p className="mt-5 max-w-full font-[family-name:var(--font-figtree)] text-[16px] leading-[1.9] text-white/95 md:mt-6 md:max-w-[210px] md:text-[15px]">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            HI-TECH. RESULTS-DRIVEN. THOUGHTFULLY DELIVERED.
           </p>
 
         </div>
@@ -29,8 +29,8 @@ const Footer = () => {
           </h3>
 
           <ul className="space-y-3 font-[family-name:var(--font-figtree)] text-[16px] text-white/90 md:text-[15px]">
-            <li><a href="#about" className="hover:underline">About</a></li>
-            <li><a href="#memberships" className="hover:underline">Membership</a></li>
+            <li><a href="#about" className="hover:underline">About us</a></li>
+            <li><a href="#memberships" className="hover:underline">Memberships</a></li>
             <li><a href="#careers" className="hover:underline">Careers</a></li>
           </ul>
         </div>
@@ -43,8 +43,7 @@ const Footer = () => {
 
           <ul className="space-y-3 font-[family-name:var(--font-figtree)] text-[16px] text-white/90 md:text-[15px]">
             <li><a href="#faq" className="hover:underline">FAQs</a></li>
-            <li><a href="#contact" className="hover:underline">Contact</a></li>
-            <li><a href="#pre-post-care" className="hover:underline">Pre/Post Care</a></li>
+            <li><a href="#contact" className="hover:underline">Contact us</a></li>
           </ul>
         </div>
 
@@ -55,15 +54,15 @@ const Footer = () => {
           </h3>
 
           <ul className="space-y-3 font-[family-name:var(--font-figtree)] text-[16px] text-white/90 md:text-[15px]">
-            <li><a href="#privacy" className="hover:underline">Privacy</a></li>
-            <li><a href="#terms" className="hover:underline">Terms</a></li>
+            <li><a href="#privacy" className="hover:underline">Privacy policy</a></li>
+            <li><a href="#terms" className="hover:underline">Terms & conditions</a></li>
           </ul>
         </div>
 
-        {/* Get In Touch */}
+        {/* Socials */}
         <div className="col-span-1 mt-1 md:col-span-1 md:mt-0">
           <h3 className="mb-4 whitespace-nowrap font-[family-name:var(--font-figtree)] text-[14px] font-semibold md:mb-5 md:text-[15px]">
-            GET IN TOUCH
+            SOCIALS
           </h3>
 
           <ul className="space-y-3 font-[family-name:var(--font-figtree)] text-[16px] text-white/90 md:text-[15px]">
@@ -74,14 +73,20 @@ const Footer = () => {
             </li>
 
             <li>
-              <a href="#linkedin" className="hover:underline">
-                LinkedIn
+              <a href="#facebook" className="hover:underline">
+                Facebook
               </a>
             </li>
 
             <li>
-              <a href="#facebook" className="hover:underline">
-                Facebook
+              <a href="#youtube" className="hover:underline">
+                YouTube
+              </a>
+            </li>
+
+            <li>
+              <a href="#x" className="hover:underline">
+                X
               </a>
             </li>
           </ul>
@@ -90,27 +95,29 @@ const Footer = () => {
         {/* Contact Details */}
         <div className="col-span-2 mt-1 md:col-span-1 md:mt-0">
           <h3 className="mb-4 whitespace-nowrap font-[family-name:var(--font-figtree)] text-[14px] font-semibold md:mb-5 md:text-[15px]">
-            SAY HELLO TO US
+            SAY HELLO.
           </h3>
 
           <div className="space-y-5 font-[family-name:var(--font-figtree)] text-[16px] text-white/90 md:text-[15px]">
 
+            {/* Contact Description */}
+            <p>
+              For appointments, enquiries or treatment guidance,
+              our team is here to help.
+            </p>
+
             {/* Phone */}
             <div>
-              <p className="mb-2">Contact Number</p>
-
               <a
-                href="tel:+917056771118"
+                href="tel:+919619666694"
                 className="underline underline-offset-2"
               >
-                +91 7056771118
+                +91 9619666694
               </a>
             </div>
 
             {/* Email */}
             <div>
-              <p className="mb-2">Email Id</p>
-
               <a
                 href="mailto:relations@glo.in"
                 className="underline underline-offset-2 break-all"
@@ -121,7 +128,7 @@ const Footer = () => {
 
             {/* Locations */}
             <div>
-              <p className="mb-3">Locations</p>
+              <p className="mb-3">LOCATIONS</p>
 
               <div className="flex flex-wrap items-center gap-x-4 gap-y-3 md:gap-x-5">
 
@@ -144,7 +151,7 @@ const Footer = () => {
                 </a>
 
                 <a
-                  href="#andheri-west"
+                  href="#bandra"
                   className="flex items-center gap-1.5 whitespace-nowrap underline underline-offset-2"
                 >
                   <svg
@@ -158,10 +165,15 @@ const Footer = () => {
                     <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
                     <circle cx="12" cy="10" r="2.5" />
                   </svg>
-                  Andheri West
+                  Bandra
                 </a>
 
               </div>
+            </div>
+
+            {/* Opening Hours */}
+            <div>
+              <p>Open daily | 10 am – 9 pm</p>
             </div>
 
           </div>

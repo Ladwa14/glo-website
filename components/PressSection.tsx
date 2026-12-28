@@ -1,24 +1,24 @@
 
-const pressLogos = [
+const pressItems = [
   {
-    name: "Vogue",
-    image: "/images/vogue.webp",
+    title: "TOP RUNNER",
+    description: "JUST DROPPED — THE SALMON DNA FACIAL",
+    link: "#featured",
   },
   {
-    name: "Forbes",
-    image: "/images/forbes.webp",
+    title: "THE GLO EDIT",
+    description: "WHAT PDRN ACTUALLY DOES",
+    link: "#featured",
   },
   {
-    name: "Elle",
-    image: "/images/elle.webp",
+    title: "IN FOCUS",
+    description: "SKIN REJUVENATION",
+    link: "#concerns",
   },
   {
-    name: "Glamour",
-    image: "/images/glamour.webp",
-  },
-  {
-    name: "Harper's Bazaar",
-    image: "/images/bazaar.webp",
+    title: "GLO MORE",
+    description: "JOIN THE CLUB",
+    link: "#memberships",
   },
 ];
 
@@ -26,7 +26,6 @@ const PressSection = () => {
   return (
     <section className="w-full bg-white py-12 md:py-16 overflow-hidden">
 
-      {/* Infinite Logo Marquee */}
       <div className="press-marquee-wrapper w-full overflow-hidden">
 
         <div className="press-marquee flex w-max">
@@ -35,20 +34,48 @@ const PressSection = () => {
             <div
               key={group}
               aria-hidden={group === 1}
-              className="flex items-center justify-around shrink-0 gap-16 md:gap-24 lg:gap-28 px-8 md:px-12 lg:px-16"
+              className="
+                flex
+                items-center
+                shrink-0
+                gap-10
+                md:gap-16
+                lg:gap-20
+                px-6
+                md:px-10
+              "
             >
-              {pressLogos.map((logo, index) => (
-                <div
-                  key={index}
-                  className="flex items-center justify-center w-[120px] sm:w-[145px] md:w-[165px] lg:w-[180px] h-[65px] md:h-[85px] shrink-0"
+
+              {pressItems.map((item, index) => (
+                <a
+                  href={item.link}
+                  key={`${group}-${index}`}
+                  tabIndex={group === 1 ? -1 : 0}
+                  className="
+                    flex
+                    flex-col
+                    justify-center
+                    shrink-0
+                    w-[230px]
+                    md:w-[280px]
+                    lg:w-[320px]
+                    min-h-[65px]
+                    md:min-h-[85px]
+                    text-[#252525]
+                  "
                 >
-                  <img
-                    src={logo.image}
-                    alt={logo.name}
-                    className="max-w-full max-h-full w-auto h-auto object-contain"
-                  />
-                </div>
+
+                  <span className="text-[11px] md:text-[13px] font-medium tracking-[0.08em]">
+                    {item.title}
+                  </span>
+
+                  <span className="mt-2 text-[12px] md:text-[14px] text-[#555555] leading-snug">
+                    {item.description}
+                  </span>
+
+                </a>
               ))}
+
             </div>
           ))}
 

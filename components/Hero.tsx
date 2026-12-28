@@ -33,7 +33,7 @@ const Hero = () => {
   };
 
   return (
-    <section className="relative w-full h-[100svh] min-h-[600px] overflow-hidden bg-[#505050]">
+    <section className="relative w-full h-[100svh] min-h-[580px] overflow-hidden bg-[#777777]">
 
       {/* Slides */}
       {slides.map((slide, index) => (
@@ -45,7 +45,6 @@ const Hero = () => {
               : "opacity-0 z-0 pointer-events-none"
           }`}
         >
-
           {/* Image Slide */}
           {slide.type === "image" && (
             <img
@@ -66,36 +65,98 @@ const Hero = () => {
               className="absolute inset-0 w-full h-full object-cover"
             />
           )}
-
         </div>
       ))}
 
       {/* Dark Overlay */}
-      <div className="absolute inset-0 z-[2] bg-black/45 pointer-events-none" />
+      <div className="absolute inset-0 z-[2] bg-black/35 pointer-events-none" />
 
       {/* Hero Content */}
-      <div className="absolute inset-0 z-[3] flex items-end px-6 md:px-12 lg:px-[4.4%] pb-28 md:pb-[7%] pointer-events-none">
+      <div className="
+        absolute inset-0 z-[3]
+        flex items-end
+        px-[18px]
+        pb-[44px]
+        md:px-12
+        lg:px-[4.4%]
+        md:pb-[7%]
+        pointer-events-none
+      ">
 
-        <div className="max-w-[650px] text-white pointer-events-auto">
+        <div className="w-full max-w-[650px] text-white pointer-events-auto">
 
-          <h1 className="hero-heading max-w-[600px] text-[36px] md:text-[48px]">
+          {/* Heading */}
+          <h1 className="
+            hero-heading
+            max-w-[600px]
+            text-[24px]
+            leading-[1.55]
+            font-normal
+            md:text-[48px]
+            md:leading-normal
+          ">
             High-performance treatments,
             made simple.
           </h1>
 
           {/* Buttons */}
-          <div className="flex flex-wrap gap-3 mt-8">
+          <div className="
+            flex
+            flex-row
+            gap-[12px]
+            mt-[14px]
+            md:gap-3
+            md:mt-8
+          ">
 
+            {/* Book Now */}
             <a
               href="#book"
-              className="min-w-[114px] px-7 py-3 bg-[#005C38] text-white text-[13px] font-medium text-center hover:bg-[#20B45A] transition-colors duration-300"
+              className="
+                flex-1
+                min-w-0
+                h-[35px]
+                flex items-center justify-center
+                bg-[#005C38]
+                text-white
+                text-[11px]
+                font-medium
+                text-center
+                hover:bg-[#20B45A]
+                transition-colors duration-300
+                md:flex-none
+                md:min-w-[114px]
+                md:h-auto
+                md:px-7
+                md:py-3
+                md:text-[13px]
+              "
             >
               Book Now
             </a>
 
+            {/* Talk To Our Team */}
             <a
               href="#contact"
-              className="min-w-[156px] px-7 py-3 bg-white text-black text-[13px] font-medium text-center hover:bg-[#eeeeee] transition-colors duration-300"
+              className="
+                flex-1
+                min-w-0
+                h-[35px]
+                flex items-center justify-center
+                bg-white
+                text-black
+                text-[11px]
+                font-medium
+                text-center
+                hover:bg-[#eeeeee]
+                transition-colors duration-300
+                md:flex-none
+                md:min-w-[156px]
+                md:h-auto
+                md:px-7
+                md:py-3
+                md:text-[13px]
+              "
             >
               Talk To Our Team
             </a>
@@ -105,14 +166,25 @@ const Hero = () => {
         </div>
       </div>
 
-      {/* Navigation Arrows */}
-      <div className="absolute bottom-6 right-6 md:bottom-10 md:right-10 z-10 flex gap-2">
+      {/* Navigation Arrows - Desktop Only */}
+      <div className="
+        hidden
+        md:flex
+        absolute bottom-10 right-10
+        z-10 gap-2
+      ">
 
         {/* Previous */}
         <button
           onClick={prevSlide}
           aria-label="Previous slide"
-          className="w-[52px] h-[52px] md:w-[60px] md:h-[60px] flex items-center justify-center bg-white/35 text-white hover:bg-white/80 hover:text-black transition-all duration-300"
+          className="
+            w-[60px] h-[60px]
+            flex items-center justify-center
+            bg-white/35 text-white
+            hover:bg-white/80 hover:text-black
+            transition-all duration-300
+          "
         >
           <svg
             width="20"
@@ -130,7 +202,13 @@ const Hero = () => {
         <button
           onClick={nextSlide}
           aria-label="Next slide"
-          className="w-[52px] h-[52px] md:w-[60px] md:h-[60px] flex items-center justify-center bg-white/35 text-white hover:bg-white/80 hover:text-black transition-all duration-300"
+          className="
+            w-[60px] h-[60px]
+            flex items-center justify-center
+            bg-white/35 text-white
+            hover:bg-white/80 hover:text-black
+            transition-all duration-300
+          "
         >
           <svg
             width="20"

@@ -23,6 +23,13 @@ const concernItems = [
   "Hair Fall",
 ];
 
+const announcementItems = [
+  "JUST DROPPED — THE SALMON DNA FACIAL →",
+  "THE GLO EDIT — WHAT PDRN ACTUALLY DOES →",
+  "IN FOCUS — SKIN REJUVENATION →",
+  "GLO MORE — JOIN THE CLUB →",
+];
+
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeSubmenu, setActiveSubmenu] = useState<MenuType>(null);
@@ -37,13 +44,8 @@ const Header = () => {
     setActiveSubmenu(null);
   };
 
-  const renderSubmenu = (
-    title: string,
-    items: string[]
-  ) => (
+  const renderSubmenu = (title: string, items: string[]) => (
     <div className="px-6 md:px-[5.5%] pt-4 pb-7">
-
-      {/* Back Navigation */}
       <button
         onClick={() => setActiveSubmenu(null)}
         className="flex items-center gap-6 mb-3 text-black hover:text-[#20B45A] transition-colors"
@@ -64,9 +66,7 @@ const Header = () => {
         </span>
       </button>
 
-      {/* Submenu Items */}
       <div className="ml-[39px] flex flex-col items-start">
-
         {items.map((item) => (
           <a
             key={item}
@@ -77,9 +77,7 @@ const Header = () => {
             {item}
           </a>
         ))}
-
       </div>
-
     </div>
   );
 
@@ -88,25 +86,26 @@ const Header = () => {
 
       {/* Announcement Bar */}
       <div className="h-[30px] bg-[#20B45A] text-white overflow-hidden flex items-center">
-
-        <div className="glo-marquee flex whitespace-nowrap">
-
-          {[...Array(3)].flatMap(() => [
-            "JUST DROPPED — THE SALMON DNA FACIAL →",
-            "THE GLO EDIT — WHAT PDRN ACTUALLY DOES →",
-            "JUST DROPPED — THE SALMON DNA FACIAL →",
-          ]).map((item, index) => (
-            <span
-              key={index}
-              className="text-[10px] md:text-[11px] tracking-wide mx-7"
+        <div className="glo-marquee flex w-max shrink-0 whitespace-nowrap">
+          {[0, 1, 2].map((group) => (
+            <div
+              key={group}
+              aria-hidden={group !== 0}
+              className="flex shrink-0 items-center"
             >
-              {item}
-              <span className="ml-7 text-white/50">•</span>
-            </span>
+              {announcementItems.map((item, index) => (
+                <span
+                  key={`${group}-${index}`}
+                  className="text-[10px] md:text-[11px] tracking-wide mx-7 shrink-0"
+                  tabIndex={group === 0 ? 0 : -1}
+                >
+                  {item}
+                  <span className="ml-7 text-white/50">•</span>
+                </span>
+              ))}
+            </div>
           ))}
-
         </div>
-
       </div>
 
       {/* Main Header */}
@@ -117,10 +116,8 @@ const Header = () => {
             : "bg-transparent text-white"
         }`}
       >
-
         {/* Left */}
         <div className="flex items-center gap-7">
-
           <button
             onClick={menuOpen ? closeMenu : openMenu}
             aria-label={menuOpen ? "Close menu" : "Open menu"}
@@ -157,7 +154,6 @@ const Header = () => {
           >
             MEMBERSHIPS
           </a>
-
         </div>
 
         {/* Center Logo */}
@@ -178,7 +174,6 @@ const Header = () => {
         >
           BOOK
         </a>
-
       </div>
 
       {/* Dropdown Navigation */}
@@ -189,18 +184,13 @@ const Header = () => {
             : "max-h-0 opacity-0 invisible"
         }`}
       >
-
         {!activeSubmenu ? (
-
-          /* Main Menu */
           <div className="px-6 md:px-[5.5%] pt-4 pb-6">
-
-            {/* Treatments */}
             <button
               onClick={() => setActiveSubmenu("treatments")}
               className="w-full flex items-center justify-between py-3 text-[15px] hover:text-[#20B45A] transition-colors"
             >
-             <a href="/treatments">Treatments</a>
+              <a href="/treatments">Treatments</a>
 
               <svg
                 width="20"
@@ -214,7 +204,6 @@ const Header = () => {
               </svg>
             </button>
 
-            {/* Concerns */}
             <button
               onClick={() => setActiveSubmenu("concerns")}
               className="w-full flex items-center justify-between py-3 text-[15px] hover:text-[#20B45A] transition-colors"
@@ -233,7 +222,6 @@ const Header = () => {
               </svg>
             </button>
 
-            {/* About */}
             <a
               href="#about"
               onClick={closeMenu}
@@ -241,21 +229,13 @@ const Header = () => {
             >
               ABOUT
             </a>
-
           </div>
-
         ) : activeSubmenu === "treatments" ? (
-
           renderSubmenu("Treatments", treatmentItems)
-
         ) : (
-
           renderSubmenu("Concerns", concernItems)
-
         )}
-
       </div>
-
     </header>
   );
 };
