@@ -183,7 +183,7 @@ export default function GloMultiActionSignaturePeelPage() {
             Peel
           </p>
 
-          <h1 className="mb-3 text-[38px] leading-[1.05] tracking-[-0.04em] text-[#202020] md:text-[48px] lg:text-[56px]">
+          <h1 className="mb-3 text-[38px] leading-[1.05] tracking-[-0.04em] text-[#202020] md:text-[48px] lg:text-[36px]">
             GLO MULTI ACTION SIGNATURE PEEL
           </h1>
 
